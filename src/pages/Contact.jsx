@@ -17,7 +17,7 @@ export const Contact = () => {
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
         title="Contact Us | IndoJapan Japanese Language School | Jalandhar & Fukuoka"
-        description="Contact IndoJapan Japanese Language School in Jalandhar, Punjab and Fukuoka, Japan. Founder & CEO: NAVDEEP VIRK. India: 9478066275, Japan: +81 80 3932 1993. Website: www.indojapanjalandhar.com."
+        description={`Contact IndoJapan Japanese Language School in Jalandhar, Punjab and Fukuoka, Japan. Founder & CEO: ${contactInfo.founder}. India: ${contactInfo.indiaPhone}, Japan: ${contactInfo.japanPhone}. Website: ${contactInfo.domain}.`}
       />
 
       {/* Header Banner */}

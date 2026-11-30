@@ -24,6 +24,12 @@ function App() {
 
             {/* 2). Courses */}
             <Route path="/courses" element={<Courses />} />
+            <Route path="/courses/jlpt" element={<Courses defaultCategory="jlpt" />} />
+            <Route path="/courses/nat" element={<Courses defaultCategory="nat" />} />
+            <Route path="/courses/nat-test" element={<Courses defaultCategory="nat" />} />
+            <Route path="/jlpt" element={<Navigate to="/courses/jlpt" replace />} />
+            <Route path="/nat-test" element={<Navigate to="/courses/nat" replace />} />
+            <Route path="/nat" element={<Navigate to="/courses/nat" replace />} />
             <Route path="/japanese-language" element={<Navigate to="/courses" replace />} />
 
             {/* 3). Student Visa (Study in Japan) */}

@@ -23,7 +23,7 @@ export const SEOHead = ({ title, description, canonical }) => {
 
     // Update Canonical URL
     let linkCanonical = document.querySelector('link[rel="canonical"]');
-    const currentUrl = canonical || `https://www.indojapanjalandhar.com${location.pathname}`;
+    const currentUrl = canonical || `https://www.indojapan.co.in${location.pathname}`;
     if (linkCanonical) {
       linkCanonical.setAttribute('href', currentUrl);
     } else {

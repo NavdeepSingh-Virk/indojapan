@@ -39,7 +39,7 @@ export const Home = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="IndoJapan Japanese Language School | Jalandhar Punjab Head Office | www.indojapanjalandhar.com"
+        title="IndoJapan Japanese Language School | Jalandhar Punjab Head Office | www.indojapan.co.in"
         description="Learn Japanese (JLPT N5 to N1) and receive authentic guidance for Japanese language school admission and student visa (COE) processing at IndoJapan Japanese Language School in Jalandhar, Punjab and Fukuoka, Japan. Founder & CEO: NAVDEEP VIRK."
       />
 
@@ -61,7 +61,7 @@ export const Home = () => {
                 <span className="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span>
                 <span className="font-bold">インド日本学園 • 語学教育</span>
                 <span className="text-red-300">•</span>
-                <span>{contactInfo.headOffice} • Founder & CEO: {contactInfo.founder}</span>
+                <span>{contactInfo.headOffice} • Founder & CEO: {contactInfo.founder} インド・パンジャーブ州ジャランダル 本社 • 創業者兼CEO：ナヴディープ・ヴィルク</span>
               </div>
 
               {/* Headline & Tagline */}
@@ -162,10 +162,10 @@ export const Home = () => {
               </div>
               <div>
                 <strong className="text-lg sm:text-xl font-black text-white block">
-                  25+ Approvals
+                  125+ Approvals
                 </strong>
                 <span className="text-sm text-slate-300 font-medium block">
-                  17 Visas & 8 COEs Granted
+                  117 Visas & 100% COEs Granted
                 </span>
               </div>
             </div>
@@ -701,7 +701,7 @@ export const Home = () => {
               to="/gallery"
               className="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm sm:text-base shrink-0 shadow-xs transition-all"
             >
-              <span>Explore All 25 Approved Documents</span>
+              <span>Explore All 26 Approved Documents</span>
               <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

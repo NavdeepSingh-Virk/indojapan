@@ -4,9 +4,11 @@ export const contactInfo = {
   japaneseName: "インド日本学園",
   founder: "NAVDEEP VIRK",
   founderTitle: "Founder & CEO",
+  founderEducation: "Studied at Nihongo Gakkou (日本語学校 - Japanese Language School in Japan)",
+  founderResidence: "Lived in Japan • Now in India (Jalandhar Head Office)",
   headOffice: "Jalandhar Punjab India Head Office",
-  domain: "www.indojapanjalandhar.com",
-  website: "https://www.indojapanjalandhar.com",
+  domain: "www.indojapan.co.in",
+  website: "https://www.indojapan.co.in",
   phone: "+91 94780 66275",
   phoneDisplay: "+91 94780 66275",
   indiaPhone: "9478066275",
@@ -16,8 +18,8 @@ export const contactInfo = {
   japanWhatsapp: "https://wa.me/818039321993?text=Hello%20IndoJapan%20Japanese%20Language%20School,%20I%20would%20like%20to%20connect%20with%20your%20Japan%20office.",
   landline: "+91 181 2456789",
   landlineDisplay: "0181-2456789",
-  email: "info@indojapanjalandhar.com",
-  admissionsEmail: "admissions@indojapanjalandhar.com",
+  email: "info@indojapan.co.in",
+  admissionsEmail: "admissions@indojapan.co.in",
   address: {
     line1: "BMC CHOWK, Near Bus Stand",
     line2: "Jalandhar, Punjab",
@@ -143,6 +145,158 @@ export const jlptLevels = [
       "Mastery of cultural nuances, idioms, and advanced literary expressions"
     ],
     targetAudience: "Scholars, translators, interpreters, and career professionals seeking senior roles in Japan"
+  }
+];
+
+export const natTestLevels = [
+  {
+    level: "5Q (Level 5)",
+    jlptEquivalent: "JLPT N5 Equivalent",
+    title: "Basic Japanese Foundation",
+    badge: "Fastest COE Requirement",
+    studyHours: "150 Hours",
+    kanjiCount: "Approx. 100 Kanji",
+    vocabCount: "Approx. 800 Words",
+    description: "The primary foundational level of the Japanese NAT-TEST. Recognized by the Immigration Services Agency of Japan as verified proof of Japanese proficiency for issuing a student Certificate of Eligibility (COE).",
+    skillsLearned: [
+      "Mastery of Hiragana and Katakana character recognition and transcription",
+      "Comprehension of fundamental daily expressions, greetings, and basic grammar patterns",
+      "Understanding short, simple conversations spoken clearly at a measured pace",
+      "Answering basic questions in student COE and embassy visa interviews"
+    ],
+    targetAudience: "First-time applicants applying for Japan student visa (April, July, October, January intakes)"
+  },
+  {
+    level: "4Q (Level 4)",
+    jlptEquivalent: "JLPT N4 Equivalent",
+    title: "Elementary Japanese Proficiency",
+    badge: "SSW & Study Visa Benchmark",
+    studyHours: "300 Hours",
+    kanjiCount: "Approx. 300 Kanji",
+    vocabCount: "Approx. 1,500 Words",
+    description: "Demonstrates competency in basic everyday communication and general sentence construction. Qualifies candidates for Specified Skilled Worker (SSW) visas and preferential language school admissions.",
+    skillsLearned: [
+      "Complex sentence structures, verb conjugations (Te-form, Ta-form, conditional forms)",
+      "Reading simple passages on daily life, shopping, directions, and health",
+      "Comprehending everyday conversational dialogue spoken at near-normal speed",
+      "Handling real-world workplace instructions and basic customer interactions in Japan"
+    ],
+    targetAudience: "Students aiming for competitive scholarships, SSW work visa applicants, and vocational trainees"
+  },
+  {
+    level: "3Q (Level 3)",
+    jlptEquivalent: "JLPT N3 Equivalent",
+    title: "Intermediate Practical Japanese",
+    badge: "Intermediate Milestone",
+    studyHours: "450 Hours",
+    kanjiCount: "Approx. 650 Kanji",
+    vocabCount: "Approx. 3,750 Words",
+    description: "The vital transition from basic to working Japanese. Enables students to comprehend natural conversations in everyday situations and access higher-tier part-time employment in Japan.",
+    skillsLearned: [
+      "Reading notices, news summaries, and informational brochures with contextual ease",
+      "Following natural-speed conversations about everyday topics and current events",
+      "Expressing nuanced personal viewpoints and logical arguments in discussions",
+      "Qualifying for customer-facing arubaito (part-time jobs) in Japanese convenience stores and restaurants"
+    ],
+    targetAudience: "Students seeking part-time job flexibility, higher wages, and direct entry into specialized colleges"
+  },
+  {
+    level: "2Q (Level 2)",
+    jlptEquivalent: "JLPT N2 Equivalent",
+    title: "Pre-Advanced Professional Japanese",
+    badge: "University & Corporate Standard",
+    studyHours: "600+ Hours",
+    kanjiCount: "Approx. 1,000 Kanji",
+    vocabCount: "Approx. 6,000 Words",
+    description: "The prestigious benchmark accepted by Japanese national and private universities, Senmon Gakko (vocational colleges), and multinational corporations for direct recruitment.",
+    skillsLearned: [
+      "Reading newspapers, editorial commentaries, and technical business texts",
+      "Comprehending lectures, group discussions, and business negotiations at native speed",
+      "Advanced honorific speech (Sonkeigo, Kenjougo, Teineigo) for professional conduct",
+      "Passing university entrance examinations (EJU) and corporate hiring interviews"
+    ],
+    targetAudience: "University degree aspirants, engineers, IT professionals, and corporate job seekers in Japan"
+  },
+  {
+    level: "1Q (Level 1)",
+    jlptEquivalent: "JLPT N1 Equivalent",
+    title: "Advanced Native-Level Mastery",
+    badge: "Expert Level",
+    studyHours: "900+ Hours",
+    kanjiCount: "Approx. 2,000+ Kanji",
+    vocabCount: "Approx. 10,000+ Words",
+    description: "Demonstrates complete command over complex Japanese across academic, literary, and corporate contexts. Matches the linguistic fluency of an educated native Japanese speaker.",
+    skillsLearned: [
+      "Comprehending complex academic dissertations, legal documents, and literary works",
+      "Engaging in high-level business presentations, debate, and executive decision-making",
+      "Nuanced understanding of cultural idioms, historical proverbs, and specialized terminology",
+      "Eligibility for permanent residency points boost and executive roles in Tokyo"
+    ],
+    targetAudience: "Interpreters, translators, researchers, and senior professionals seeking permanent residency in Japan"
+  }
+];
+
+export const natTestInfo = {
+  title: "Japanese NAT-TEST (日本語NAT-TEST)",
+  organizer: "Senmon Kyouiku Publishing Co., Ltd. (Tokyo, Japan)",
+  purpose: "Official Japanese language proficiency evaluation for non-native speakers, patterned directly on the JLPT curriculum.",
+  immigrationRecognition: "Fully approved and accepted by the Immigration Services Agency of Japan (出入国在留管理庁) for Certificate of Eligibility (COE) and Student Visa processing.",
+  frequency: "6 times every calendar year (Conducted every even month: February, April, June, August, October, December)",
+  resultsTurnaround: "Official results and score reports issued in approximately 3 weeks — more than twice as fast as JLPT.",
+  testSections: [
+    { name: "Language Knowledge (Words & Kanji)", desc: "Tests character recognition, vocabulary meaning, and usage in context." },
+    { name: "Language Knowledge (Grammar & Reading)", desc: "Evaluates sentence structures, particle usage, and comprehension of written passages." },
+    { name: "Listening Comprehension", desc: "Measures auditory comprehension of spoken dialogues, classroom instructions, and situational scenarios." }
+  ],
+  advantages: [
+    {
+      title: "6 Exam Cycles Per Year",
+      desc: "Unlike JLPT which is held only in July and December, NAT-TEST takes place in Feb, Apr, Jun, Aug, Oct, and Dec so you never miss an intake deadline."
+    },
+    {
+      title: "Rapid 3-Week Results",
+      desc: "Score cards arrive in ~3 weeks, giving you the fastest qualifying certificate to submit with your COE visa file."
+    },
+    {
+      title: "Identical JLPT Alignment",
+      desc: "Same 5-level format (5Q = N5, 4Q = N4, 3Q = N3, 2Q = N2, 1Q = N1), identical question format, and equal scoring rigor."
+    },
+    {
+      title: "100% COE & Embassy Approved",
+      desc: "Recognized by Japanese language institutes, universities, immigration bureaus, and Japanese embassies worldwide."
+    }
+  ],
+  scheduleCycles: [
+    { month: "February", testCode: "Exam 1", idealFor: "April / July Intake COE filing" },
+    { month: "April", testCode: "Exam 2", idealFor: "July / October Intake COE filing" },
+    { month: "June", testCode: "Exam 3", idealFor: "October Intake COE filing" },
+    { month: "August", testCode: "Exam 4", idealFor: "January / April Intake COE filing" },
+    { month: "October", testCode: "Exam 5", idealFor: "January / April Intake COE filing" },
+    { month: "December", testCode: "Exam 6", idealFor: "April / July Intake COE filing" }
+  ]
+};
+
+export const courseDropdownItems = [
+  {
+    title: "JLPT Courses (N5 to N1)",
+    subtitle: "Japanese Language Proficiency Test",
+    badge: "July & Dec Exams",
+    description: "Standard worldwide Japanese qualification for academic and corporate career goals.",
+    path: "/courses/jlpt"
+  },
+  {
+    title: "NAT-TEST Courses (5Q to 1Q)",
+    subtitle: "Japanese NAT-TEST Preparation",
+    badge: "6 Times a Year • Fast Results",
+    description: "Fast-track COE and student visa qualification accepted by Japanese immigration.",
+    path: "/courses/nat"
+  },
+  {
+    title: "All Courses & Batches",
+    subtitle: "Complete Curriculum Overview",
+    badge: "Offline & Online",
+    description: "Explore all levels, class schedules (Morning & Afternoon), and writing systems.",
+    path: "/courses"
   }
 ];
 
@@ -280,9 +434,9 @@ export const visaMilestones = [
 ];
 
 export const galleryCategories = [
-  { id: 'all', label: 'All Approvals (25)' },
+  { id: 'all', label: 'All Approvals (26)' },
   { id: 'visas', label: 'Japan Visa Stamped (17)' },
-  { id: 'coe', label: 'COE Approvals (8)' }
+  { id: 'coe', label: 'COE Approvals (9)' }
 ];
 
 export const galleryItems = [
@@ -538,6 +692,16 @@ export const galleryItems = [
     tag: 'COE Issued',
     image: '/images/coe/coe9.jpeg',
     caption: 'Authentic Certificate of Eligibility approved for study in Japan.'
+  },
+  {
+    id: 26,
+    category: 'coe',
+    title: 'Certificate of Eligibility (COE) #10',
+    subtitle: 'IndoJapan Student Approval',
+    destination: 'Certificate of Eligibility (COE)',
+    tag: 'COE Issued',
+    image: '/images/coe/coe10.jpeg',
+    caption: 'Official Certificate of Eligibility (在留資格認定証明書) approval for IndoJapan student.'
   }
 ];
 

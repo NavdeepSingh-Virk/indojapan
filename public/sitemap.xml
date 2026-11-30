@@ -2,50 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- 1). Home -->
   <url>
-    <loc>https://www.indojapanjalandhar.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://www.indojapan.co.in/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- 2). Courses -->
   <url>
-    <loc>https://www.indojapanjalandhar.com/courses</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://www.indojapan.co.in/courses</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  <!-- 3). About Us -->
   <url>
-    <loc>https://www.indojapanjalandhar.com/about</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://www.indojapan.co.in/courses/jlpt</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.indojapan.co.in/courses/nat</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- 3). Student Visa -->
+  <url>
+    <loc>https://www.indojapan.co.in/student-visa</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- 4). Jobs in India -->
+  <url>
+    <loc>https://www.indojapan.co.in/jobs-in-india</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- 5). Work in Japan -->
+  <url>
+    <loc>https://www.indojapan.co.in/work-in-japan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- 6). About Us -->
+  <url>
+    <loc>https://www.indojapan.co.in/about</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- 4). Admission (How to apply) -->
+  <!-- 7). Gallery -->
   <url>
-    <loc>https://www.indojapanjalandhar.com/admission/how-to-apply</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <!-- 5). Blog -->
-  <url>
-    <loc>https://www.indojapanjalandhar.com/blog</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://www.indojapan.co.in/gallery</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- 6). Gallery -->
+  <!-- 8). Contact Us -->
   <url>
-    <loc>https://www.indojapanjalandhar.com/gallery</loc>
-    <lastmod>2026-11-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <!-- 7). Contact Us -->
-  <url>
-    <loc>https://www.indojapanjalandhar.com/contact</loc>
-    <lastmod>2026-11-15</lastmod>
+    <loc>https://www.indojapan.co.in/contact</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

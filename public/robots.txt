@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.indojapanjalandhar.com/sitemap.xml
+Sitemap: https://www.indojapan.co.in/sitemap.xml

@@ -62,17 +62,17 @@ export const Footer = () => {
               </li>
               <li>
                 <Link to="/courses" className="hover:text-white transition-colors flex items-center gap-2">
-                  <span className="text-red-500 font-bold">•</span> Courses (JLPT N5 to N1)
-                </Link>
-              </li>
-              <li>
-                <Link to="/jobs-in-india" className="hover:text-white transition-colors flex items-center gap-2">
-                  <span className="text-red-500 font-bold">•</span> Jobs in India (Japanese MNCs)
+                  <span className="text-red-500 font-bold">•</span> Courses (JLPT & NAT-TEST)
                 </Link>
               </li>
               <li>
                 <Link to="/student-visa" className="hover:text-white transition-colors flex items-center gap-2">
                   <span className="text-red-500 font-bold">•</span> Student Visa (Study in Japan)
+                </Link>
+              </li>
+              <li>
+                <Link to="/jobs-in-india" className="hover:text-white transition-colors flex items-center gap-2">
+                  <span className="text-red-500 font-bold">•</span> Jobs in India (Japanese MNCs)
                 </Link>
               </li>
               <li>
@@ -267,9 +267,9 @@ export const Footer = () => {
             <span>•</span>
             <Link to="/courses" className="hover:text-white transition-colors">Courses</Link>
             <span>•</span>
-            <Link to="/jobs-in-india" className="hover:text-white transition-colors">Jobs in India</Link>
-            <span>•</span>
             <Link to="/student-visa" className="hover:text-white transition-colors">Student Visa</Link>
+            <span>•</span>
+            <Link to="/jobs-in-india" className="hover:text-white transition-colors">Jobs in India</Link>
             <span>•</span>
             <Link to="/work-in-japan" className="hover:text-white transition-colors">Work in Japan</Link>
             <span>•</span>
