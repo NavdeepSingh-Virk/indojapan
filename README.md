@@ -5,7 +5,7 @@ Official modern frontend web application for **IndoJapan Japanese Language Schoo
 - **Founder & Director:** NAVDEEP VIRK
 - **India Contact:** +91 94780 66275
 - **Japan Contact:** +81 80 3932 1993
-- **Official Domain:** [www.indojapanjalandhar.com](https://www.indojapanjalandhar.com)
+- **Official Domain:** [www.indojapan.co.in](https://www.indojapan.co.in)
 - **Head Office:** BMC CHOWK, Near Bus Stand, Jalandhar, Punjab – 144001, India
 
 ---
