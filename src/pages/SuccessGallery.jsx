@@ -27,8 +27,10 @@ export const SuccessGallery = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="Gallery | IndoJapan Japanese Language School | Jalandhar"
-        description="View real student visa grants, Certificate of Eligibility (COE) approvals, Japanese language classroom sessions in Jalandhar, and student life in Japan at IndoJapan Japanese Language School."
+        title="Approved Japan Student Visas & COEs | Japan Student Visa Consultant Jalandhar — IndoJapan"
+        description="View verified Japan Student Visas and Certificate of Eligibility (COE) approvals from IndoJapan, your trusted Japan Student Visa Consultant Jalandhar for Study in Japan from India."
+        keywords="Japan Student Visa Consultant Jalandhar, Study in Japan from India, Japanese Language Institute in Jalandhar, JLPT Coaching in Jalandhar"
+        canonical="https://www.indojapan.co.in/gallery"
       />
 
       {/* Header Banner */}

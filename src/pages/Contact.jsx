@@ -1,6 +1,7 @@
 import React from 'react';
 import { 
   Phone, 
+  Mail,
   MapPin, 
   Clock, 
   CheckCircle2, 
@@ -16,8 +17,10 @@ export const Contact = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="Contact Us | IndoJapan Japanese Language School | Jalandhar & Fukuoka"
-        description={`Contact IndoJapan Japanese Language School in Jalandhar, Punjab and Fukuoka, Japan. Founder & CEO: ${contactInfo.founder}. India: ${contactInfo.indiaPhone}, Japan: ${contactInfo.japanPhone}. Website: ${contactInfo.domain}.`}
+        title="Contact IndoJapan Jalandhar, Punjab | Japanese Language & Japan Visa Office"
+        description={`Contact IndoJapan Japanese Language Institute in Jalandhar, Punjab at BMC Chowk near Bus Stand. Call ${contactInfo.indiaPhone} or email ${contactInfo.email} for JLPT Coaching, NAT TEST prep, and Japan Student & SSW Visa counseling.`}
+        keywords="Japanese Language Institute in Jalandhar, Japan Student Visa Consultant Jalandhar, JLPT Coaching in Jalandhar, NAT TEST Coaching Punjab, Japan SSW Visa Consultant India"
+        canonical="https://www.indojapan.co.in/contact"
       />
 
       {/* Header Banner */}
@@ -30,10 +33,10 @@ export const Contact = () => {
               <span>{contactInfo.headOffice}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
-              Contact IndoJapan <span className="text-red-600 block sm:inline">Japanese Language School</span>
+              Contact IndoJapan <span className="text-red-600 block sm:inline">Jalandhar, Punjab</span>
             </h1>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              Reach out directly to our Founder & CEO <strong>{contactInfo.founder}</strong> and advisory team in Jalandhar, Punjab, or our Fukuoka Office in Japan.
+              Reach out directly to Founder &amp; CEO <strong>{contactInfo.founder}</strong> and our advisory team at BMC Chowk, Jalandhar, Punjab for Japanese Language Classes, JLPT &amp; NAT-TEST coaching, or Japan Student &amp; SSW Visa counseling.
             </p>
           </div>
         </div>
@@ -129,6 +132,15 @@ export const Contact = () => {
                       className="font-black text-slate-900 hover:text-red-600 transition-colors text-xl sm:text-2xl font-mono block mt-0.5"
                     >
                       {contactInfo.indiaPhone}
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400 uppercase font-bold block">Email</span>
+                    <a
+                      href={`mailto:${contactInfo.email}`}
+                      className="text-sm font-bold text-slate-800 hover:text-red-600 transition-colors break-all block"
+                    >
+                      {contactInfo.email}
                     </a>
                   </div>
                   <div>
@@ -243,6 +255,12 @@ export const Contact = () => {
                   </strong>
                   <p className="text-slate-700 font-medium leading-relaxed">
                     Jalandhar, Punjab – 144001
+                  </p>
+                  <p className="text-sm font-semibold text-slate-700 flex items-center gap-1.5">
+                    <Mail className="w-4 h-4 text-red-600 shrink-0" />
+                    <a href={`mailto:${contactInfo.email}`} className="hover:text-red-600 transition-colors">
+                      {contactInfo.email}
+                    </a>
                   </p>
                   <p className="text-xs font-mono text-slate-500">Domain: {contactInfo.domain}</p>
                 </div>

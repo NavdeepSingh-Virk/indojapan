@@ -77,8 +77,10 @@ export const WorkInJapan = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="Work in Japan: SSW & TITP Visa Guide | IndoJapan Japanese Language School Jalandhar"
-        description="Comprehensive guide on Specified Skilled Worker (SSW Tokutei Ginou) and TITP Technical Intern Training Program visas in Japan. 12 designated industries, JLPT N4 coaching at Jalandhar Head Office. Founder & CEO: NAVDEEP VIRK."
+        title="Japan SSW Visa Consultant India | Work in Japan (SSW & TITP) — IndoJapan"
+        description="Experienced Japan SSW Visa Consultant India in Jalandhar, Punjab. Training for JLPT N4 / JFT-Basic, Prometric skill tests, and Specified Skilled Worker (SSW) & TITP visas."
+        keywords="Japan SSW Visa Consultant India, JLPT Coaching in Jalandhar, Japanese Language Classes in Punjab, Study in Japan from India"
+        canonical="https://www.indojapan.co.in/work-in-japan"
       />
 
       {/* Hero Banner */}
@@ -97,11 +99,11 @@ export const WorkInJapan = () => {
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
-                Work in Japan: <span className="text-red-600">SSW & TITP Visa Programs (日本就労ビザ)</span>
+                Japan SSW Visa Consultant India: <span className="text-red-600">SSW &amp; TITP Work Visas (日本就労ビザ)</span>
               </h1>
 
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-2xl">
-                Explore official employment pathways to Japan. Learn about the <strong>Specified Skilled Worker (SSW / 特定技能)</strong> and <strong>Technical Intern Training Program (TITP / 技能実習)</strong>, requirements (JLPT N4 & skill tests), salary standards, and 12 designated sectors.
+                Looking for a reliable <strong>Japan SSW Visa Consultant India</strong>? Explore official employment pathways to Japan including the <strong>Specified Skilled Worker (SSW / 特定技能)</strong> and <strong>Technical Intern Training Program (TITP / 技能実習)</strong>, with JLPT N4 / JFT-Basic coaching, skill test guidance, and 12+ designated sectors.
               </p>
 
               {/* Action buttons */}

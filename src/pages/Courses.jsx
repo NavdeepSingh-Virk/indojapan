@@ -34,11 +34,41 @@ export const Courses = ({ defaultCategory }) => {
     setUserTab(tab);
   };
 
+  const seoConfig =
+    routeTab === 'jlpt'
+      ? {
+          title: 'JLPT Coaching in Jalandhar (N5 to N1) | Japanese Language Classes in Punjab — IndoJapan',
+          description:
+            'Join top-rated JLPT Coaching in Jalandhar (N5 to N1) and Japanese Language Classes in Punjab at IndoJapan Japanese Language School. Offline & online batches.',
+          keywords:
+            'JLPT Coaching in Jalandhar, Japanese Language Classes in Punjab, Japanese Language Institute in Jalandhar, Study in Japan from India',
+          canonical: 'https://www.indojapan.co.in/courses/jlpt'
+        }
+      : routeTab === 'nat'
+      ? {
+          title: 'NAT TEST Coaching Punjab (5Q to 1Q) | IndoJapan Japanese Language Institute Jalandhar',
+          description:
+            'Fast-track NAT TEST Coaching Punjab (5Q to 1Q) at IndoJapan Jalandhar. 6 exams yearly with 3-week results, 100% accepted for Japan Student Visa COE filing.',
+          keywords:
+            'NAT TEST Coaching Punjab, Japanese Language Classes in Punjab, JLPT Coaching in Jalandhar, Japan Student Visa Consultant Jalandhar',
+          canonical: 'https://www.indojapan.co.in/courses/nat'
+        }
+      : {
+          title: 'JLPT Coaching in Jalandhar & NAT TEST Coaching Punjab | IndoJapan Courses',
+          description:
+            'Structured Japanese Language Classes in Punjab offering JLPT Coaching in Jalandhar (N5–N1) and NAT TEST Coaching Punjab (5Q–1Q) for Study in Japan and SSW visas.',
+          keywords:
+            'JLPT Coaching in Jalandhar, NAT TEST Coaching Punjab, Japanese Language Classes in Punjab, Japanese Language Institute in Jalandhar',
+          canonical: 'https://www.indojapan.co.in/courses'
+        };
+
   return (
     <div className="bg-[#fafbfc] text-slate-800">
-      <SEOHead 
-        title="Japanese Language Courses (JLPT & NAT-TEST) | IndoJapan Japanese Language School | Jalandhar"
-        description="Comprehensive Japanese language courses: JLPT N5 to N1 and NAT-TEST 5Q to 1Q at IndoJapan Japanese Language School, Jalandhar Punjab Head Office. Master Hiragana, Katakana, Kanji, and conversational Japanese."
+      <SEOHead
+        title={seoConfig.title}
+        description={seoConfig.description}
+        keywords={seoConfig.keywords}
+        canonical={seoConfig.canonical}
       />
 
       {/* Header Banner */}
@@ -51,10 +81,10 @@ export const Courses = ({ defaultCategory }) => {
               <span>{contactInfo.headOffice} • Founder & CEO: {contactInfo.founder}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-              Japanese Language Courses <span className="text-red-600 block sm:inline">(JLPT N5〜N1 & NAT-TEST)</span>
+              JLPT Coaching in Jalandhar &amp; <span className="text-red-600 block sm:inline">NAT TEST Coaching Punjab</span>
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-slate-700 leading-relaxed font-normal">
-              Structured Japanese language training designed for Indian students aiming for study visas, Certificate of Eligibility (COE), and professional careers in Japan.
+              Structured <strong className="text-slate-900 font-bold">Japanese Language Classes in Punjab</strong> (JLPT N5〜N1 &amp; NAT-TEST 5Q〜1Q) designed for students aiming to <strong className="text-slate-900 font-bold">Study in Japan from India</strong>, obtain a Certificate of Eligibility (COE), or qualify for SSW careers.
             </p>
             
             {/* Quick Filter Navigation Buttons */}
@@ -196,7 +226,7 @@ export const Courses = ({ defaultCategory }) => {
                 JLPT • 日本語能力試験
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
-                JLPT Levels (N5 to N1) Preparation Modules
+                JLPT Coaching in Jalandhar (N5 to N1 Modules)
               </h2>
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-3xl mx-auto">
                 The Japanese Language Proficiency Test is held twice a year (July & December) and is recognized globally by universities, employers, and immigration authorities.
@@ -298,7 +328,7 @@ export const Courses = ({ defaultCategory }) => {
                 日本語 NAT-TEST • 6 Times A Year
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
-                Japanese NAT-TEST (5Q to 1Q) Preparation
+                NAT TEST Coaching Punjab (5Q to 1Q Preparation)
               </h2>
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-3xl mx-auto">
                 The Japanese NAT-TEST is conducted <strong className="text-slate-900 font-black">6 times every year</strong> with official results issued in just <strong className="text-amber-700 font-black">3 weeks</strong>. Fully accepted by Japanese immigration authorities for Certificate of Eligibility (COE) and Student Visas.
@@ -479,7 +509,7 @@ export const Courses = ({ defaultCategory }) => {
                 Offline & Online Classes • Monday to Saturday
               </span>
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
-                Class Schedules at Jalandhar Head Office
+                Japanese Language Classes in Punjab — Jalandhar Batch Schedules
               </h2>
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-2xl mx-auto">
                 Classes are conducted Monday to Saturday both offline at our BMC Chowk campus in Jalandhar and live interactive online for students across Punjab. Sunday is off.

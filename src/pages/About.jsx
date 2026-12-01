@@ -19,8 +19,10 @@ export const About = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="About Us | IndoJapan Japanese Language School | Jalandhar & Fukuoka"
-        description="Learn about IndoJapan Japanese Language School in Jalandhar. Founder & CEO: NAVDEEP VIRK — lived in Japan, studied from Nihongo Gakkou, now based in India."
+        title="About IndoJapan | Japanese Language Institute in Jalandhar, Punjab"
+        description="Meet Founder & CEO NAVDEEP VIRK at IndoJapan, a premier Japanese Language Institute in Jalandhar offering Japanese Language Classes in Punjab and Japan visa guidance."
+        keywords="Japanese Language Institute in Jalandhar, Japanese Language Classes in Punjab, Japan Student Visa Consultant Jalandhar, Study in Japan from India"
+        canonical="https://www.indojapan.co.in/about"
       />
 
       {/* Header Banner */}
@@ -33,10 +35,10 @@ export const About = () => {
               <span>{contactInfo.headOffice}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-              About IndoJapan <span className="text-red-600 block sm:inline">Japanese Language School</span>
+              About IndoJapan <span className="text-red-600 block sm:inline">Japanese Language Institute in Jalandhar</span>
             </h1>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              Founded and led by <strong>{contactInfo.founder}</strong> (Founder & CEO), who lived in Japan and studied at an accredited Nihongo Gakkou (Japanese Language School). Now based in India at our Jalandhar Head Office, providing authentic Japanese language education and study visa guidance.
+              Founded and led by <strong>{contactInfo.founder}</strong> (Founder &amp; CEO), who lived in Japan and studied at an accredited Nihongo Gakkou. Now based at our Jalandhar, Punjab Head Office, we provide <strong>Japanese Language Classes in Punjab</strong> and trusted support as a <strong>Japan Student Visa Consultant Jalandhar</strong>.
             </p>
           </div>
         </div>

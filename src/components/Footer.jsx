@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
   Phone, 
+  Mail,
   MapPin, 
   Clock, 
   ShieldCheck, 
@@ -200,6 +201,20 @@ export const Footer = () => {
                   <strong className="text-white font-extrabold text-base sm:text-lg group-hover:text-red-400 transition-colors font-mono">
                     {contactInfo.indiaPhone}
                   </strong>
+                </div>
+              </a>
+
+              {/* Official Email */}
+              <a
+                href={`mailto:${contactInfo.email}`}
+                className="flex items-start gap-3 text-slate-300 hover:text-white transition-colors group"
+              >
+                <Mail className="w-5 h-5 text-red-500 shrink-0 mt-0.5" />
+                <div>
+                  <span className="text-xs text-slate-400 uppercase font-bold block">Email Address</span>
+                  <span className="text-slate-200 text-sm sm:text-[14.5px] font-semibold group-hover:text-red-400 transition-colors break-all block">
+                    {contactInfo.email}
+                  </span>
                 </div>
               </a>
 

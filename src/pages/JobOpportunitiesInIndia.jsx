@@ -96,8 +96,10 @@ export const JobOpportunitiesInIndia = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="Job Opportunities in India | Japanese Companies in India | IndoJapan Language School"
-        description="Comprehensive directory of 125+ top Japanese companies hiring in India across Automotive, IT, Electronics, Finance, Pharma, and Engineering. Learn Japanese with IndoJapan in Jalandhar."
+        title="Japanese Companies Hiring in India | IndoJapan Japanese Language Institute in Jalandhar"
+        description="Explore 125+ Japanese MNCs hiring bilingual talent in India. Join our Japanese Language Institute in Jalandhar and Japanese Language Classes in Punjab for JLPT career prep."
+        keywords="Japanese Language Institute in Jalandhar, Japanese Language Classes in Punjab, JLPT Coaching in Jalandhar, Japanese Companies in India"
+        canonical="https://www.indojapan.co.in/jobs-in-india"
       />
 
       {/* ======================================================== */}

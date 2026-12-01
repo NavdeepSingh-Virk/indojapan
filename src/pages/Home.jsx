@@ -39,8 +39,10 @@ export const Home = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="IndoJapan Japanese Language School | Jalandhar Punjab Head Office | www.indojapan.co.in"
-        description="Learn Japanese (JLPT N5 to N1) and receive authentic guidance for Japanese language school admission and student visa (COE) processing at IndoJapan Japanese Language School in Jalandhar, Punjab and Fukuoka, Japan. Founder & CEO: NAVDEEP VIRK."
+        title="IndoJapan | Japanese Language Institute in Jalandhar & Study in Japan"
+        description="Premier Japanese Language Institute in Jalandhar offering Japanese Language Classes in Punjab, JLPT Coaching, NAT TEST prep, and Study in Japan from India guidance."
+        keywords="Japanese Language Institute in Jalandhar, Japanese Language Classes in Punjab, Study in Japan from India, JLPT Coaching in Jalandhar, NAT TEST Coaching Punjab"
+        canonical="https://www.indojapan.co.in/"
       />
 
       {/* ======================================================== */}
@@ -66,17 +68,17 @@ export const Home = () => {
 
               {/* Headline & Tagline */}
               <div className="space-y-3">
-                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-black text-slate-900 tracking-tight leading-[1.12]">
-                  IndoJapan <span className="text-red-600">Japanese Language School</span>
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[50px] font-black text-slate-900 tracking-tight leading-[1.12]">
+                  Premier <span className="text-red-600">Japanese Language Institute in Jalandhar</span> &amp; Study in Japan Consultant
                 </h1>
                 <div className="inline-block py-2 px-5 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-red-700 text-white font-black text-lg sm:text-xl md:text-2xl shadow-sm">
-                  Your Journey to Japan Starts Here • 日本への第一歩
+                  IndoJapan Japanese Language School • 日本への第一歩
                 </div>
               </div>
 
               {/* Exact Supporting Text */}
               <p className="text-base sm:text-lg md:text-xl text-slate-700 leading-relaxed max-w-2xl font-normal">
-                Master Japanese language (<strong className="text-slate-900 font-black">JLPT N5 to N1</strong>), apply to top accredited Japanese language institutes, and secure your Japan student visa with verified, transparent guidance from Founder & CEO <strong className="text-slate-900 font-black">{contactInfo.founder}</strong>.
+                Join top-rated <strong className="text-slate-900 font-black">Japanese Language Classes in Punjab</strong> (<strong className="text-slate-900 font-black">JLPT N5 to N1 &amp; NAT-TEST</strong>), apply to accredited Japanese language institutes, and <strong className="text-slate-900 font-black">Study in Japan from India</strong> with verified guidance from Founder &amp; CEO <strong className="text-slate-900 font-black">{contactInfo.founder}</strong>.
               </p>
 
               {/* Action Buttons */}
@@ -596,10 +598,10 @@ export const Home = () => {
                 <span>Direct Work Visa Option</span>
               </span>
               <h3 className="text-2xl sm:text-3xl font-black text-slate-900">
-                Specified Skilled Worker (SSW) 19 Sectors & Application Steps
+                Japan SSW Visa Consultant India — Specified Skilled Worker (SSW) 19 Sectors
               </h3>
               <p className="text-base text-slate-700 leading-relaxed font-normal">
-                Want to work directly in Japan? Japan's Specified Skilled Worker (SSW) visa program welcomes skilled Indian workers across 19 designated sectors with equal pay to Japanese nationals.
+                Want to work directly in Japan? As a trusted <strong className="text-slate-900 font-bold">Japan SSW Visa Consultant India</strong>, we guide skilled Indian workers across 19 designated sectors with JLPT N4 / JFT-Basic coaching and equal-pay career pathways.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-sm font-bold text-slate-800 pt-1">
                 <div className="p-2.5 bg-white rounded-xl border border-slate-200 text-center">1. Skills Test</div>
@@ -800,24 +802,24 @@ export const Home = () => {
                   <BookOpen className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-black text-slate-900">
-                  Japanese Language Learning
+                  JLPT Coaching in Jalandhar &amp; NAT TEST Prep
                 </h3>
                 <ul className="space-y-2 text-base text-slate-700 font-normal">
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
-                    <span>Introduction to Japanese script</span>
+                    <span>Japanese Language Classes in Punjab</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
-                    <span>JLPT N5 to N1 level training</span>
+                    <span>JLPT N5 to N1 &amp; NAT TEST Coaching Punjab</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
-                    <span>Grammar, vocabulary & Kanji</span>
+                    <span>Grammar, vocabulary &amp; Kanji</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 shrink-0"></span>
-                    <span>Reading & listening comprehension</span>
+                    <span>Reading &amp; listening comprehension</span>
                   </li>
                 </ul>
               </div>
@@ -837,7 +839,7 @@ export const Home = () => {
                   <GraduationCap className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-black text-slate-900">
-                  Study in Japan
+                  Study in Japan from India
                 </h3>
                 <ul className="space-y-2 text-base text-slate-700 font-normal">
                   <li className="flex items-center gap-2">
@@ -850,11 +852,11 @@ export const Home = () => {
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-slate-600 shrink-0"></span>
-                    <span>Admission procedures & forms</span>
+                    <span>Admission procedures &amp; forms</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-slate-600 shrink-0"></span>
-                    <span>Course & admission information</span>
+                    <span>Course &amp; admission information</span>
                   </li>
                 </ul>
               </div>
@@ -874,7 +876,7 @@ export const Home = () => {
                   <FileText className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-black text-slate-900">
-                  Student Visa Assistance
+                  Japan Student Visa Consultant Jalandhar
                 </h3>
                 <ul className="space-y-2 text-base text-slate-700 font-normal">
                   <li className="flex items-center gap-2">
@@ -958,10 +960,10 @@ export const Home = () => {
               </span>
               {/* Exact Suggested Heading */}
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
-                Start Learning Japanese – From Beginner to Advanced
+                Start Learning Japanese – JLPT Coaching in Jalandhar &amp; NAT TEST Prep
               </h2>
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-3xl">
-                The Japanese-Language Proficiency Test (JLPT) is the official standardized exam measuring Japanese language competency for non-native speakers. We guide students systematically through each stage.
+                Our <strong className="text-slate-900 font-bold">Japanese Language Classes in Punjab</strong> prepare students for both the Japanese-Language Proficiency Test (JLPT) and <strong className="text-slate-900 font-bold">NAT TEST Coaching Punjab</strong> (5Q to 1Q) with structured classroom and online batches.
               </p>
             </div>
 

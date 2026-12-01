@@ -1,41 +1,31 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 
-export const SEOHead = ({ title, description, canonical }) => {
+const DEFAULT_TITLE = 'IndoJapan | Japanese Language Institute in Jalandhar & Study in Japan';
+const DEFAULT_DESCRIPTION =
+  'Top Japanese Language Institute in Jalandhar offering Japanese Language Classes in Punjab, JLPT Coaching, NAT TEST prep, Japan Student Visa & SSW Visa consultancy.';
+
+export const SEOHead = ({ title, description, canonical, keywords }) => {
   const location = useLocation();
+  const resolvedTitle = title || DEFAULT_TITLE;
+  const resolvedDescription = description || DEFAULT_DESCRIPTION;
+  const normalizedPath = location.pathname === '/' ? '/' : location.pathname.replace(/\/+$/, '');
+  const resolvedCanonical = canonical || `https://www.indojapan.co.in${normalizedPath}`;
 
   useEffect(() => {
-    // Update Title
-    if (title) {
-      document.title = title;
-    }
-
-    // Update Meta Description
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute('content', description || 'IndoJapan Japanese Language School in Jalandhar, Punjab provides Japanese language training and Japan study visa guidance.');
-    } else {
-      metaDescription = document.createElement('meta');
-      metaDescription.name = 'description';
-      metaDescription.content = description || '';
-      document.head.appendChild(metaDescription);
-    }
-
-    // Update Canonical URL
-    let linkCanonical = document.querySelector('link[rel="canonical"]');
-    const currentUrl = canonical || `https://www.indojapan.co.in${location.pathname}`;
-    if (linkCanonical) {
-      linkCanonical.setAttribute('href', currentUrl);
-    } else {
-      linkCanonical = document.createElement('link');
-      linkCanonical.rel = 'canonical';
-      linkCanonical.href = currentUrl;
-      document.head.appendChild(linkCanonical);
-    }
-
-    // Scroll to top on page navigation
     window.scrollTo(0, 0);
-  }, [title, description, canonical, location.pathname]);
+  }, [location.pathname]);
 
-  return null;
+  return (
+    <Helmet prioritizeSeoTags>
+      <title>{resolvedTitle}</title>
+      <meta name="description" content={resolvedDescription} />
+      {keywords && <meta name="keywords" content={keywords} />}
+      <link rel="canonical" href={resolvedCanonical} />
+      <meta property="og:title" content={resolvedTitle} />
+      <meta property="og:description" content={resolvedDescription} />
+      <meta property="og:url" content={resolvedCanonical} />
+    </Helmet>
+  );
 };

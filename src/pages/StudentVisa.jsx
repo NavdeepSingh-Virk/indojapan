@@ -60,8 +60,10 @@ export const StudentVisa = () => {
   return (
     <div className="bg-[#fafbfc] text-slate-800">
       <SEOHead 
-        title="Japan Student Visa & Study in Japan Guide | IndoJapan Japanese Language School Jalandhar"
-        description="Complete guide on Study in Japan, Japanese language school admissions, Certificate of Eligibility (COE), and Student Visa processing. Founder & CEO: NAVDEEP VIRK, Jalandhar Head Office."
+        title="Japan Student Visa Consultant Jalandhar | Study in Japan from India — IndoJapan"
+        description="Trusted Japan Student Visa Consultant Jalandhar for Study in Japan from India. Complete guidance on Japanese language school admissions, COE filing, and student visas."
+        keywords="Japan Student Visa Consultant Jalandhar, Study in Japan from India, Japanese Language Institute in Jalandhar, Japan SSW Visa Consultant India"
+        canonical="https://www.indojapan.co.in/student-visa"
       />
 
       {/* Hero Banner */}
@@ -80,11 +82,11 @@ export const StudentVisa = () => {
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
-                Study in Japan: <span className="text-red-600">Complete Student Visa & COE Guide (日本留学)</span>
+                Study in Japan from India: <span className="text-red-600">Japan Student Visa Consultant Jalandhar</span>
               </h1>
 
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal max-w-2xl">
-                Your journey to studying and building a career in Japan starts here. Learn about accredited Japanese language schools, the Certificate of Eligibility (COE) process, financial sponsorship standards, and legal part-time work rights.
+                Planning to <strong className="text-slate-900 font-bold">Study in Japan from India</strong>? As a dedicated <strong className="text-slate-900 font-bold">Japan Student Visa Consultant Jalandhar</strong>, IndoJapan guides you through accredited Japanese language school admissions, Certificate of Eligibility (COE) processing, financial sponsorship, and legal 28-hour part-time work rights.
               </p>
 
               {/* Action buttons */}
